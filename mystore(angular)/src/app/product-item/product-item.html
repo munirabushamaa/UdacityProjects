@@ -1,0 +1,24 @@
+<article class="product-card">
+  <a [routerLink]="['/product', product.id]" class="image-link">
+    <img [src]="product.url" [alt]="product.name" />
+  </a>
+  <h3>{{ product.name }}</h3>
+  <p class="price">{{ product.price | currency }}</p>
+
+  <a class="details-link" [routerLink]="['/product', product.id]">View Details</a>
+
+  <label>
+    <span class="sr-only">Quantity</span>
+    <select [(ngModel)]="quantity">
+      <option [ngValue]="1">1</option>
+      <option [ngValue]="2">2</option>
+      <option [ngValue]="3">3</option>
+      <option [ngValue]="4">4</option>
+      <option [ngValue]="5">5</option>
+    </select>
+  </label>
+
+  <button (click)="addToCart.emit({ product: product, quantity: quantity })">
+    Add to cart
+  </button>
+</article>

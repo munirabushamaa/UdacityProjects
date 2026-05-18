@@ -1,0 +1,13 @@
+<section class="list-wrap">
+  <p class="cart-message" *ngIf="cartMessage">{{ cartMessage }}</p>
+  <p class="status" *ngIf="isLoading">Loading products...</p>
+  <p class="status error" *ngIf="!isLoading && errorMessage">{{ errorMessage }}</p>
+
+  <div class="product-grid" *ngIf="!isLoading && !errorMessage">
+    <app-product-item
+      *ngFor="let product of products"
+      [product]="product"
+      (addToCart)="onAddToCart($event)"
+    ></app-product-item>
+  </div>
+</section>

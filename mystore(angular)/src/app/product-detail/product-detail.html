@@ -1,0 +1,29 @@
+<p class="detail-status" *ngIf="isLoading">Loading product...</p>
+
+<section *ngIf="!isLoading && product" class="detail-card">
+  <img [src]="product.url" [alt]="product.name" class="detail-image" />
+  <div class="detail-content">
+    <h1>{{ product.name }}</h1>
+    <p class="price">{{ product.price | currency }}</p>
+    <p>{{ product.description }}</p>
+
+    <label>
+      <span class="sr-only">Quantity</span>
+      <select [(ngModel)]="quantity">
+        <option [ngValue]="1">1</option>
+        <option [ngValue]="2">2</option>
+        <option [ngValue]="3">3</option>
+        <option [ngValue]="4">4</option>
+        <option [ngValue]="5">5</option>
+      </select>
+    </label>
+
+    <button (click)="addToCart()">Add to cart</button>
+    <a routerLink="/products">Back to product list</a>
+  </div>
+</section>
+
+<div *ngIf="!isLoading && notFound">
+  <p>Product not found</p>
+  <a routerLink="/products">Back to Products</a>
+</div>

@@ -1,0 +1,50 @@
+.checkout-card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #d7e7ef;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input.ng-invalid.ng-touched {
+  border-color: #cb2b2b;
+}
+
+.error {
+  color: #cb2b2b;
+  margin: 0 0 0.3rem;
+  font-size: 0.9rem;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+button {
+  border: 0;
+  border-radius: 4px;
+  background: #1482ee;
+  color: #fff;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #066fd0;
+}

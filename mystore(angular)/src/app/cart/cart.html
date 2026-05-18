@@ -1,0 +1,77 @@
+<section class="cart-page">
+  <div *ngIf="items.length === 0; else hasItems" class="empty">
+    <p>Your cart is empty</p>
+    <a routerLink="/products">Browse products</a>
+  </div>
+
+  <ng-template #hasItems>
+    <div class="cart-layout">
+      <div class="cart-items">
+        <div class="cart-item" *ngFor="let item of items">
+          <img [src]="item.product.url" [alt]="item.product.name" />
+          <div class="item-info">
+            <h3>{{ item.product.name }}</h3>
+            <p class="price">{{ item.product.price | currency }}</p>
+            <label>
+              Amount:
+              <input
+                type="number"
+                min="1"
+                [ngModel]="item.quantity"
+                (ngModelChange)="updateQuantity(item.product.id, $event)"
+              />
+            </label>
+            <button class="remove" (click)="removeItem(item.product.id)">Remove</button>
+          </div>
+        </div>
+
+        <p class="total">Total: {{ totalPrice | currency }}</p>
+      </div>
+
+      <form class="checkout-form" #checkoutForm="ngForm" (ngSubmit)="onSubmit(checkoutForm)" novalidate>
+        <label for="fullName">Full name</label>
+        <input
+          id="fullName"
+          name="fullName"
+          type="text"
+          required
+          minlength="3"
+          placeholder="(minimum 3 characters)"
+          [(ngModel)]="fullName"
+          #nameModel="ngModel"
+        />
+        <p class="error" *ngIf="nameModel.invalid && nameModel.touched">Please enter at least 3 characters.</p>
+
+        <label for="address">Address</label>
+        <input
+          id="address"
+          name="address"
+          type="text"
+          required
+          minlength="6"
+          placeholder="(minimum 6 characters)"
+          [(ngModel)]="address"
+          #addressModel="ngModel"
+        />
+        <p class="error" *ngIf="addressModel.invalid && addressModel.touched">Please enter at least 6 characters.</p>
+
+        <label for="creditCard">Credit card number</label>
+        <input
+          id="creditCard"
+          name="creditCard"
+          type="text"
+          required
+          pattern="[0-9]{16}"
+          placeholder="(16-digit number)"
+          [(ngModel)]="creditCard"
+          #cardModel="ngModel"
+        />
+        <p class="error" *ngIf="cardModel.invalid && cardModel.touched">Please enter a valid 16-digit number.</p>
+
+        <small>We'll never share your payment details with anyone else.</small>
+
+        <button type="submit" class="submit">Submit</button>
+      </form>
+    </div>
+  </ng-template>
+</section>

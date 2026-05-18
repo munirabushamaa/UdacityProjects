@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Book",
+    "price": 9.99,
+    "url": "https://via.placeholder.com/150?text=Book",
+    "description": "You can read it!"
+  },
+  {
+    "id": 2,
+    "name": "Headphones",
+    "price": 249.99,
+    "url": "https://via.placeholder.com/150?text=Headphones",
+    "description": "Wireless over-ear headphones with clear sound."
+  },
+  {
+    "id": 3,
+    "name": "Backpack",
+    "price": 79.99,
+    "url": "https://via.placeholder.com/150?text=Backpack",
+    "description": "Durable daily backpack with padded straps."
+  },
+  {
+    "id": 4,
+    "name": "Desk Lamp",
+    "price": 39.99,
+    "url": "https://via.placeholder.com/150?text=Desk+Lamp",
+    "description": "LED desk lamp with adjustable brightness."
+  },
+  {
+    "id": 5,
+    "name": "Keyboard",
+    "price": 59.99,
+    "url": "https://via.placeholder.com/150?text=Keyboard",
+    "description": "Comfortable keyboard for work and gaming."
+  },
+  {
+    "id": 6,
+    "name": "Wireless Mouse",
+    "price": 29.99,
+    "url": "https://via.placeholder.com/150?text=Mouse",
+    "description": "Ergonomic mouse with smooth tracking."
+  },
+  {
+    "id": 7,
+    "name": "Notebook",
+    "price": 6.49,
+    "url": "https://via.placeholder.com/150?text=Notebook",
+    "description": "Lined notebook for notes and planning."
+  },
+  {
+    "id": 8,
+    "name": "Pen Set",
+    "price": 12.99,
+    "url": "https://via.placeholder.com/150?text=Pen+Set",
+    "description": "Set of premium smooth-writing pens."
+  },
+  {
+    "id": 9,
+    "name": "Coffee Mug",
+    "price": 14.99,
+    "url": "https://via.placeholder.com/150?text=Coffee+Mug",
+    "description": "Ceramic mug perfect for hot drinks."
+  },
+  {
+    "id": 10,
+    "name": "Water Bottle",
+    "price": 18.99,
+    "url": "https://via.placeholder.com/150?text=Water+Bottle",
+    "description": "Insulated bottle that keeps drinks cold."
+  },
+  {
+    "id": 11,
+    "name": "Phone Stand",
+    "price": 16.99,
+    "url": "https://via.placeholder.com/150?text=Phone+Stand",
+    "description": "Adjustable stand for desk and video calls."
+  },
+  {
+    "id": 12,
+    "name": "Portable Charger",
+    "price": 34.99,
+    "url": "https://via.placeholder.com/150?text=Power+Bank",
+    "description": "Compact power bank for charging on the go."
+  },
+  {
+    "id": 13,
+    "name": "Bluetooth Speaker",
+    "price": 69.99,
+    "url": "https://via.placeholder.com/150?text=Speaker",
+    "description": "Portable speaker with rich sound and bass."
+  },
+  {
+    "id": 14,
+    "name": "Webcam",
+    "price": 89.99,
+    "url": "https://via.placeholder.com/150?text=Webcam",
+    "description": "HD webcam for meetings and streaming."
+  },
+  {
+    "id": 15,
+    "name": "Yoga Mat",
+    "price": 24.99,
+    "url": "https://via.placeholder.com/150?text=Yoga+Mat",
+    "description": "Non-slip mat for workouts and stretching."
+  },
+  {
+    "id": 16,
+    "name": "Running Shoes",
+    "price": 119.99,
+    "url": "https://via.placeholder.com/150?text=Running+Shoes",
+    "description": "Lightweight shoes with cushioned support."
+  },
+  {
+    "id": 17,
+    "name": "Sunglasses",
+    "price": 44.99,
+    "url": "https://via.placeholder.com/150?text=Sunglasses",
+    "description": "UV-protection sunglasses with modern frame."
+  },
+  {
+    "id": 18,
+    "name": "Travel Pillow",
+    "price": 21.99,
+    "url": "https://via.placeholder.com/150?text=Travel+Pillow",
+    "description": "Neck pillow designed for comfortable travel."
+  },
+  {
+    "id": 19,
+    "name": "Smart Watch",
+    "price": 199.99,
+    "url": "https://via.placeholder.com/150?text=Smart+Watch",
+    "description": "Track activity, heart rate, and notifications."
+  },
+  {
+    "id": 20,
+    "name": "Wireless Earbuds",
+    "price": 129.99,
+    "url": "https://via.placeholder.com/150?text=Earbuds",
+    "description": "Compact earbuds with noise isolation."
+  }
+]

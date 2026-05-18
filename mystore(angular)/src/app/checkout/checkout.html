@@ -1,0 +1,52 @@
+<section class="checkout-card">
+  <h1>Checkout</h1>
+
+  <form #checkoutForm="ngForm" (ngSubmit)="onSubmit(checkoutForm)" novalidate>
+    <label for="fullName">Full Name</label>
+    <input
+      id="fullName"
+      name="fullName"
+      type="text"
+      [(ngModel)]="fullName"
+      required
+      minlength="3"
+      #nameModel="ngModel"
+    />
+    <p class="error" *ngIf="nameModel.invalid && nameModel.touched">
+      Full name is required and must be at least 3 characters.
+    </p>
+
+    <label for="address">Address</label>
+    <input
+      id="address"
+      name="address"
+      type="text"
+      [(ngModel)]="address"
+      required
+      minlength="6"
+      #addressModel="ngModel"
+    />
+    <p class="error" *ngIf="addressModel.invalid && addressModel.touched">
+      Address is required and must be at least 6 characters.
+    </p>
+
+    <label for="creditCard">Credit Card</label>
+    <input
+      id="creditCard"
+      name="creditCard"
+      type="text"
+      [(ngModel)]="creditCard"
+      required
+      pattern="[0-9]{16}"
+      #cardModel="ngModel"
+    />
+    <p class="error" *ngIf="cardModel.invalid && cardModel.touched">
+      Credit card must be exactly 16 digits.
+    </p>
+
+    <div class="actions">
+      <button type="submit">Submit Order</button>
+      <a routerLink="/cart">Back to Cart</a>
+    </div>
+  </form>
+</section>
